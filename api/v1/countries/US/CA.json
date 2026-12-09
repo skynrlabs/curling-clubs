@@ -1,0 +1,100 @@
+[
+ {
+  "slug": "central-california-curling-club",
+  "name": "Central California Curling Club",
+  "city": "Stockton",
+  "province": "CA",
+  "country": "US",
+  "lat": 37.957702,
+  "lng": -121.290779,
+  "website": "https://www.facebook.com/CenCalCurling/",
+  "phone": "",
+  "email": "",
+  "club_types": []
+ },
+ {
+  "slug": "curl-san-diego",
+  "name": "Curl San Diego",
+  "city": "Carlsbad",
+  "province": "CA",
+  "country": "US",
+  "lat": 33.121439,
+  "lng": -117.270193,
+  "website": "http://curlsandiego.org/",
+  "phone": "+1 (760) 893-8219",
+  "email": "",
+  "club_types": []
+ },
+ {
+  "slug": "hollywood-curling",
+  "name": "Hollywood Curling",
+  "city": "Los Angeles",
+  "province": "CA",
+  "country": "US",
+  "lat": 34.228678,
+  "lng": -118.45014,
+  "website": "https://hollywoodcurling.org/",
+  "phone": "",
+  "email": "",
+  "club_types": []
+ },
+ {
+  "slug": "orange-county-curling",
+  "name": "Orange County Curling Club",
+  "city": "Lakewood",
+  "province": "CA",
+  "country": "US",
+  "lat": 33.830219,
+  "lng": -118.163203,
+  "website": "http://www.occurling.com/",
+  "phone": "+1 (714) 902-9198",
+  "email": "",
+  "club_types": []
+ },
+ {
+  "slug": "san-francisco-bay-area-curling-club",
+  "name": "San Francisco Bay Area Curling Club",
+  "city": "Oakland",
+  "province": "CA",
+  "country": "US",
+  "lat": 37.743509,
+  "lng": -122.193521,
+  "website": "https://bayareacurling.com/",
+  "phone": "",
+  "email": "",
+  "club_types": []
+ },
+ {
+  "slug": "socal-curling-club",
+  "name": "SoCal Curling Club",
+  "city": "Simi Valley",
+  "province": "CA",
+  "country": "US",
+  "lat": 34.26774,
+  "lng": -118.753807,
+  "website": "http://www.socalcurling.org/",
+  "phone": "",
+  "email": "",
+  "club_types": []
+ },
+ {
+  "slug": "wine-country-curling-club-of-northern-california",
+  "name": "Wine Country Curling Club of Northern California",
+  "city": "Roseville",
+  "province": "CA",
+  "country": "US",
+  "lat": 38.727534,
+  "lng": -121.285595,
+  "website": "https://winecountrycurlingclub.com/about/",
+  "phone": "",
+  "email": "",
+  "club_types": [
+   "recreational",
+   "competitive",
+   "mixed",
+   "youth",
+   "seniors",
+   "wheelchair"
+  ]
+ }
+]

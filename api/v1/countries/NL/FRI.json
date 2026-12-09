@@ -1,0 +1,28 @@
+[
+ {
+  "slug": "curling-club-fryslan-heerenveen",
+  "name": "Curling Club Fryslan - Heerenveen",
+  "city": "Heerenveen",
+  "province": "FRI",
+  "country": "NL",
+  "lat": null,
+  "lng": null,
+  "website": "https://fryskecurlingclub.nl/",
+  "phone": "+31513637700",
+  "email": "info@fryskecurlingclub.nl",
+  "club_types": []
+ },
+ {
+  "slug": "curling-club-fryslan-leeuwarden",
+  "name": "Curling Club Fryslan - Leeuwarden",
+  "city": "Leeuwarden",
+  "province": "FRI",
+  "country": "NL",
+  "lat": null,
+  "lng": null,
+  "website": "https://fryskecurlingclub.nl/",
+  "phone": "+31582135555",
+  "email": "info@fryskecurlingclub.nl",
+  "club_types": []
+ }
+]

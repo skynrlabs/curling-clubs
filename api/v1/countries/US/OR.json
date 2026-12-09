@@ -1,0 +1,41 @@
+[
+ {
+  "slug": "bend-curling-club",
+  "name": "Bend Curling Club",
+  "city": "Bend",
+  "province": "OR",
+  "country": "US",
+  "lat": 44.058173,
+  "lng": -121.31531,
+  "website": "http://www.bendcurlingclub.org/",
+  "phone": "",
+  "email": "",
+  "club_types": []
+ },
+ {
+  "slug": "evergreen-curling-club",
+  "name": "Evergreen Curling Club",
+  "city": "Beaverton",
+  "province": "OR",
+  "country": "US",
+  "lat": 45.482962,
+  "lng": -122.790438,
+  "website": "http://evergreencurling.org/",
+  "phone": "",
+  "email": "",
+  "club_types": []
+ },
+ {
+  "slug": "klamath-falls-curling-club",
+  "name": "Klamath Falls Curling Club",
+  "city": "Klamath Falls",
+  "province": "OR",
+  "country": "US",
+  "lat": 42.224867,
+  "lng": -121.78167,
+  "website": "",
+  "phone": "",
+  "email": "",
+  "club_types": []
+ }
+]

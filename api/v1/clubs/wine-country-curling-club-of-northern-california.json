@@ -1,0 +1,33 @@
+{
+ "slug": "wine-country-curling-club-of-northern-california",
+ "name": "Wine Country Curling Club of Northern California",
+ "city": "Roseville",
+ "province": "CA",
+ "country": "US",
+ "location_name": "",
+ "address": "1009 Orlando Ave",
+ "address2": "",
+ "postal_code": "95661",
+ "lat": 38.727534,
+ "lng": -121.285595,
+ "website": "https://winecountrycurlingclub.com/about/",
+ "website_platform": "other",
+ "email": "",
+ "phone": "",
+ "club_types": [
+  "recreational",
+  "competitive",
+  "mixed",
+  "youth",
+  "seniors",
+  "wheelchair"
+ ],
+ "socials": {},
+ "description": "",
+ "ice_times": "",
+ "facilities": "",
+ "membership_info": "",
+ "history": "",
+ "updated": "2026-07-28",
+ "coords_source": "osm"
+}

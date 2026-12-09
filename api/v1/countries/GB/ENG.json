@@ -1,0 +1,67 @@
+[
+ {
+  "slug": "glendale-curling-club",
+  "name": "Glendale Curling Club",
+  "city": "Wooler",
+  "province": "ENG",
+  "country": "GB",
+  "lat": 55.545851,
+  "lng": -2.014756,
+  "website": "https://www.curlingengland.com/clubs/glendale-cc-info/",
+  "phone": "",
+  "email": "",
+  "club_types": []
+ },
+ {
+  "slug": "preston-curling-club",
+  "name": "Preston Curling Club",
+  "city": "Preston",
+  "province": "ENG",
+  "country": "GB",
+  "lat": 53.785776,
+  "lng": -2.712017,
+  "website": "https://prestoncurling.club",
+  "phone": "",
+  "email": "",
+  "club_types": []
+ },
+ {
+  "slug": "south-of-england-curling-club",
+  "name": "South of England Curling Club",
+  "city": "London",
+  "province": "ENG",
+  "country": "GB",
+  "lat": 51.507446,
+  "lng": -0.127765,
+  "website": "https://www.curlingengland.com/clubs/south-of-england-cc-info/",
+  "phone": "",
+  "email": "",
+  "club_types": []
+ },
+ {
+  "slug": "st-georges-curling-club",
+  "name": "St George's Curling Club",
+  "city": "Edinburgh",
+  "province": "ENG",
+  "country": "GB",
+  "lat": 52.911047,
+  "lng": 1.107401,
+  "website": "https://www.curlingengland.com/clubs/st-georges-curling-club-info/",
+  "phone": "",
+  "email": "",
+  "club_types": []
+ },
+ {
+  "slug": "tunbridge-wells-curling-club",
+  "name": "Tunbridge Wells Curling Club",
+  "city": "Kent",
+  "province": "ENG",
+  "country": "GB",
+  "lat": 51.124625,
+  "lng": 0.340178,
+  "website": "https://tunbridgewellscurlingclub.co.uk/",
+  "phone": "+44 1892 487139",
+  "email": "info@tunbridgewellscurlingclub.co.uk",
+  "club_types": []
+ }
+]

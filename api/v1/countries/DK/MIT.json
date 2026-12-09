@@ -1,0 +1,28 @@
+[
+ {
+  "slug": "aarhus-curling-klub",
+  "name": "Aarhus Curling Klub",
+  "city": "Aarhus",
+  "province": "MIT",
+  "country": "DK",
+  "lat": null,
+  "lng": null,
+  "website": "https://aarhuscurlingklub.dk/",
+  "phone": "",
+  "email": "",
+  "club_types": []
+ },
+ {
+  "slug": "silkeborg-curling-club",
+  "name": "Silkeborg Curling Club",
+  "city": "Silkeborg",
+  "province": "MIT",
+  "country": "DK",
+  "lat": null,
+  "lng": null,
+  "website": "https://silkeborgcurling.dk/",
+  "phone": "",
+  "email": "",
+  "club_types": []
+ }
+]

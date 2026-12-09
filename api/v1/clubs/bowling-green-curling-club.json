@@ -1,0 +1,31 @@
+{
+ "slug": "bowling-green-curling-club",
+ "name": "Bowling Green Curling Club",
+ "city": "Bowling Green",
+ "province": "OH",
+ "country": "US",
+ "location_name": "",
+ "address": "",
+ "address2": "",
+ "postal_code": "",
+ "lat": 41.374774,
+ "lng": -83.651323,
+ "website": "http://www.bgcurlingclub.com/",
+ "website_platform": "ccm",
+ "email": "",
+ "phone": "",
+ "club_types": [
+  "recreational",
+  "competitive",
+  "mixed",
+  "youth"
+ ],
+ "socials": {},
+ "description": "",
+ "ice_times": "",
+ "facilities": "",
+ "membership_info": "",
+ "history": "",
+ "updated": "2026-07-20",
+ "coords_source": "osm"
+}

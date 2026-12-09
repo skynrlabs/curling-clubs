@@ -1,0 +1,54 @@
+[
+ {
+  "slug": "boise-curling-club",
+  "name": "Boise Curling Club",
+  "city": "Boise",
+  "province": "ID",
+  "country": "US",
+  "lat": 43.616616,
+  "lng": -116.200886,
+  "website": "http://www.boisecurlingclub.org/",
+  "phone": "",
+  "email": "",
+  "club_types": []
+ },
+ {
+  "slug": "inland-northwest-curling-club",
+  "name": "Inland Northwest Curling Club",
+  "city": "Coeur d'Alene",
+  "province": "ID",
+  "country": "US",
+  "lat": 47.674299,
+  "lng": -116.781153,
+  "website": "http://inwcurling.com/",
+  "phone": "",
+  "email": "",
+  "club_types": []
+ },
+ {
+  "slug": "mccall-curling-club",
+  "name": "McCall Curling Club",
+  "city": "McCall",
+  "province": "ID",
+  "country": "US",
+  "lat": 44.917667,
+  "lng": -116.079582,
+  "website": "https://www.mccallgolfclub.com/",
+  "phone": "+1 (208) 634-7200",
+  "email": "",
+  "club_types": []
+ },
+ {
+  "slug": "teton-valley-curling-club",
+  "name": "Teton Valley Curling Club",
+  "city": "Victor",
+  "province": "ID",
+  "country": "US",
+  "lat": 43.594791,
+  "lng": -111.103475,
+  "website": "http://www.tetonvalleyfoundation.org/",
+  "phone": "+1 (208) 970-7498",
+  "email": "info@tetonvalleyfoundation.org",
+  "club_types": []
+ }
+]

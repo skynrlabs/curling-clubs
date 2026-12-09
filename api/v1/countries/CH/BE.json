@@ -1,0 +1,28 @@
+[
+ {
+  "slug": "curlinghalle-bern",
+  "name": "Curlinghalle Bern",
+  "city": "Bern",
+  "province": "BE",
+  "country": "CH",
+  "lat": 46.948474,
+  "lng": 7.452175,
+  "website": "",
+  "phone": "",
+  "email": "",
+  "club_types": []
+ },
+ {
+  "slug": "curlinghalle-langenthal",
+  "name": "Curlinghalle Langenthal",
+  "city": "Langenthal",
+  "province": "BE",
+  "country": "CH",
+  "lat": 47.211602,
+  "lng": 7.788786,
+  "website": "",
+  "phone": "",
+  "email": "",
+  "club_types": []
+ }
+]

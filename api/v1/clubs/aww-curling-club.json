@@ -1,0 +1,31 @@
+{
+ "slug": "aww-curling-club",
+ "name": "AWW Curling Club",
+ "city": "Aberdeen",
+ "province": "SCT",
+ "country": "GB",
+ "location_name": "",
+ "address": "",
+ "address2": "",
+ "postal_code": "",
+ "lat": null,
+ "lng": null,
+ "website": "",
+ "website_platform": "unknown",
+ "email": "",
+ "phone": "",
+ "club_types": [
+  "recreational",
+  "competitive",
+  "mixed",
+  "youth",
+  "seniors"
+ ],
+ "socials": {},
+ "description": "",
+ "ice_times": "",
+ "facilities": "",
+ "membership_info": "",
+ "history": "",
+ "updated": "2026-06-14"
+}

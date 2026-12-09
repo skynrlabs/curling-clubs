@@ -1,0 +1,41 @@
+[
+ {
+  "slug": "jersey-pinelands-curling-club",
+  "name": "Jersey Pinelands Curling Club",
+  "city": "Pennsauken",
+  "province": "NJ",
+  "country": "US",
+  "lat": 39.962923,
+  "lng": -75.080467,
+  "website": "http://www.jerseycurling.org/",
+  "phone": "",
+  "email": "",
+  "club_types": []
+ },
+ {
+  "slug": "plainfield-curling-club",
+  "name": "Plainfield Curling Club",
+  "city": "South Plainfield",
+  "province": "NJ",
+  "country": "US",
+  "lat": 40.55566,
+  "lng": -74.41261,
+  "website": "http://njcurling.org/",
+  "phone": "+1 (908) 668-9460",
+  "email": "",
+  "club_types": []
+ },
+ {
+  "slug": "princeton-univ-curling-club",
+  "name": "Princeton Univ. Curling Club",
+  "city": "Princeton",
+  "province": "NJ",
+  "country": "US",
+  "lat": null,
+  "lng": null,
+  "website": "",
+  "phone": "+1 (250) 295-6400",
+  "email": "",
+  "club_types": []
+ }
+]

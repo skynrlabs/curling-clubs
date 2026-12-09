@@ -1,0 +1,28 @@
+[
+ {
+  "slug": "charleston-curling-club",
+  "name": "Charleston Curling Club",
+  "city": "North Charleston",
+  "province": "SC",
+  "country": "US",
+  "lat": 32.939197,
+  "lng": -80.046294,
+  "website": "https://charlestoncurlingclub.com/",
+  "phone": "+1 (843) 790-3584",
+  "email": "",
+  "club_types": []
+ },
+ {
+  "slug": "palmetto-curling-club",
+  "name": "Palmetto Curling Club",
+  "city": "Taylors",
+  "province": "SC",
+  "country": "US",
+  "lat": 34.884853,
+  "lng": -82.300712,
+  "website": "http://palmettocurling.com/",
+  "phone": "+1 (864) 214-4244",
+  "email": "",
+  "club_types": []
+ }
+]

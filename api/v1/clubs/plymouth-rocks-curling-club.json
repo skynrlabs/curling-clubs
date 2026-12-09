@@ -1,0 +1,29 @@
+{
+ "slug": "plymouth-rocks-curling-club",
+ "name": "Plymouth Rocks Curling Club",
+ "city": "Plymouth",
+ "province": "NH",
+ "country": "US",
+ "location_name": "",
+ "address": "",
+ "address2": "",
+ "postal_code": "",
+ "lat": 43.744065,
+ "lng": -71.723839,
+ "website": "https://plymouthrocksccorg.wordpress.com/",
+ "website_platform": "other",
+ "email": "",
+ "phone": "",
+ "club_types": [
+  "recreational",
+  "competitive"
+ ],
+ "socials": {},
+ "description": "",
+ "ice_times": "",
+ "facilities": "",
+ "membership_info": "",
+ "history": "",
+ "updated": "2026-07-20",
+ "coords_source": "osm"
+}

@@ -1,0 +1,67 @@
+[
+ {
+  "slug": "chicago-curling-club",
+  "name": "Chicago Curling Club",
+  "city": "Northbrook",
+  "province": "IL",
+  "country": "US",
+  "lat": 42.137023,
+  "lng": -87.792699,
+  "website": "https://chicagocurlingclub.org/",
+  "phone": "+1 (847) 564-9877",
+  "email": "info@chicagocurlingclub.org",
+  "club_types": []
+ },
+ {
+  "slug": "exmoor-curling-club",
+  "name": "Exmoor Curling Club",
+  "city": "Highland Park",
+  "province": "IL",
+  "country": "US",
+  "lat": 42.194265,
+  "lng": -87.813226,
+  "website": "https://www.exmoorcountryclub.org/",
+  "phone": "+1 (847) 432-3600",
+  "email": "",
+  "club_types": []
+ },
+ {
+  "slug": "waltham-curling-club",
+  "name": "Waltham Curling Club",
+  "city": "Triumph",
+  "province": "IL",
+  "country": "US",
+  "lat": 41.498861,
+  "lng": -89.02061,
+  "website": "https://walthamcurling.org/",
+  "phone": "+1 (815) 538-3420",
+  "email": "",
+  "club_types": []
+ },
+ {
+  "slug": "wilmette-curling-club",
+  "name": "Wilmette Curling Club",
+  "city": "Wilmette",
+  "province": "IL",
+  "country": "US",
+  "lat": 42.076066,
+  "lng": -87.711556,
+  "website": "http://www.wilmettecurling.org/",
+  "phone": "",
+  "email": "",
+  "club_types": []
+ },
+ {
+  "slug": "windy-city-curling-club",
+  "name": "Windy City Curling Club",
+  "city": "Villa Park",
+  "province": "IL",
+  "country": "US",
+  "lat": 41.862055,
+  "lng": -87.982332,
+  "website": "https://windycitycurling.com/",
+  "phone": "+1 (630) 426-9150",
+  "email": "",
+  "club_types": []
+ }
+]

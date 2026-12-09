@@ -1,0 +1,28 @@
+[
+ {
+  "slug": "great-smoky-mountains-curling-club",
+  "name": "Great Smoky Mountains Curling Club",
+  "city": "Knoxville",
+  "province": "TN",
+  "country": "US",
+  "lat": 35.941657,
+  "lng": -83.980147,
+  "website": "http://www.curlknoxville.com/",
+  "phone": "",
+  "email": "",
+  "club_types": []
+ },
+ {
+  "slug": "nashville-curling-club",
+  "name": "Nashville Curling Club",
+  "city": "Nashville",
+  "province": "TN",
+  "country": "US",
+  "lat": 36.157856,
+  "lng": -86.867821,
+  "website": "https://www.teelinenash.com/",
+  "phone": "+1 (629) 302-2724",
+  "email": "",
+  "club_types": []
+ }
+]

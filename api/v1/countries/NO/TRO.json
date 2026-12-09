@@ -1,0 +1,28 @@
+[
+ {
+  "slug": "oppdal-curlingklubb",
+  "name": "Oppdal Curlingklubb",
+  "city": "Oppdal",
+  "province": "TRO",
+  "country": "NO",
+  "lat": null,
+  "lng": null,
+  "website": "http://www.oppdalcurling.no/",
+  "phone": "+47 901 10 453",
+  "email": "post@oppdalcurling.no",
+  "club_types": []
+ },
+ {
+  "slug": "trondheim-curlingklubb",
+  "name": "Trondheim Curlingklubb",
+  "city": "Trondheim",
+  "province": "TRO",
+  "country": "NO",
+  "lat": 63.362478,
+  "lng": 10.350582,
+  "website": "http://www.trondheimcurling.no/",
+  "phone": "+47 938 71 780",
+  "email": "post@trondheimcurling.no",
+  "club_types": []
+ }
+]

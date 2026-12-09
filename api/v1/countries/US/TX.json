@@ -1,0 +1,41 @@
+[
+ {
+  "slug": "curling-club-of-houston",
+  "name": "Curling Club of Houston",
+  "city": "Houston",
+  "province": "TX",
+  "country": "US",
+  "lat": 29.713518,
+  "lng": -95.51272,
+  "website": "http://houstoncurling.com/",
+  "phone": "",
+  "email": "president@houstoncurling.com",
+  "club_types": []
+ },
+ {
+  "slug": "dallasfort-worth-curling-club",
+  "name": "Dallas/Fort Worth Curling Club",
+  "city": "Irving",
+  "province": "TX",
+  "country": "US",
+  "lat": 32.829518,
+  "lng": -96.944218,
+  "website": "http://www.dfwcurling.com/",
+  "phone": "",
+  "email": "",
+  "club_types": []
+ },
+ {
+  "slug": "lone-star-curling-club",
+  "name": "Lone Star Curling Club",
+  "city": "Austin",
+  "province": "TX",
+  "country": "US",
+  "lat": 30.378203,
+  "lng": -97.729759,
+  "website": "https://lonestarcurling.com/",
+  "phone": "",
+  "email": "",
+  "club_types": []
+ }
+]

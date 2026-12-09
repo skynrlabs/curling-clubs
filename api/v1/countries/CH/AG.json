@@ -1,0 +1,28 @@
+[
+ {
+  "slug": "cc-baden-regio",
+  "name": "CC Baden Regio",
+  "city": "Dättwil",
+  "province": "AG",
+  "country": "CH",
+  "lat": 47.456743,
+  "lng": 8.283382,
+  "website": "",
+  "phone": "",
+  "email": "",
+  "club_types": []
+ },
+ {
+  "slug": "curling-halle-aarau",
+  "name": "Curling Halle Aarau",
+  "city": "Suhr",
+  "province": "AG",
+  "country": "CH",
+  "lat": 47.381832,
+  "lng": 8.061695,
+  "website": "",
+  "phone": "",
+  "email": "",
+  "club_types": []
+ }
+]

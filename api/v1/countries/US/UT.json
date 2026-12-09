@@ -1,0 +1,41 @@
+[
+ {
+  "slug": "ogden-curling-club",
+  "name": "Ogden Curling Club",
+  "city": "Ogden",
+  "province": "UT",
+  "country": "US",
+  "lat": 41.223005,
+  "lng": -111.973846,
+  "website": "http://www.utahcurling.com/ogdencurling/",
+  "phone": "",
+  "email": "",
+  "club_types": []
+ },
+ {
+  "slug": "oval-curling-club",
+  "name": "Oval Curling Club",
+  "city": "Kearns",
+  "province": "UT",
+  "country": "US",
+  "lat": 40.64825,
+  "lng": -112.005654,
+  "website": "https://www.ovalcurling.com",
+  "phone": "",
+  "email": "",
+  "club_types": []
+ },
+ {
+  "slug": "park-city-curling-club",
+  "name": "Park City Curling Club",
+  "city": "Park City",
+  "province": "UT",
+  "country": "US",
+  "lat": 40.646092,
+  "lng": -111.497996,
+  "website": "https://www.parkcity.org/departments/park-city-ice-arena",
+  "phone": "+1 (435) 615-5707",
+  "email": "",
+  "club_types": []
+ }
+]

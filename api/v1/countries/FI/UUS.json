@@ -1,0 +1,54 @@
+[
+ {
+  "slug": "copper-hill-cc",
+  "name": "Copper Hill CC",
+  "city": "Espoo",
+  "province": "UUS",
+  "country": "FI",
+  "lat": null,
+  "lng": null,
+  "website": "https://copperhillcc.fi/",
+  "phone": "",
+  "email": "",
+  "club_types": []
+ },
+ {
+  "slug": "curling-ladies-lohja",
+  "name": "Curling Ladies Lohja",
+  "city": "Lohja",
+  "province": "UUS",
+  "country": "FI",
+  "lat": null,
+  "lng": null,
+  "website": "https://curlingladieslohja.fi/",
+  "phone": "",
+  "email": "",
+  "club_types": []
+ },
+ {
+  "slug": "hyc-curlaajat",
+  "name": "Helsingin Yliopiston Curlaajat",
+  "city": "Helsinki",
+  "province": "UUS",
+  "country": "FI",
+  "lat": 60.547862,
+  "lng": 24.796579,
+  "website": "https://hyc.fi/",
+  "phone": "",
+  "email": "",
+  "club_types": []
+ },
+ {
+  "slug": "hyvinkaan-curling",
+  "name": "Hyvinkään Curling",
+  "city": "Hyvinkää",
+  "province": "UUS",
+  "country": "FI",
+  "lat": 60.547862,
+  "lng": 24.796579,
+  "website": "https://hyvinkaaancurling.fi/",
+  "phone": "",
+  "email": "",
+  "club_types": []
+ }
+]

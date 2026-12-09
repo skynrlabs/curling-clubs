@@ -1,0 +1,28 @@
+[
+ {
+  "slug": "circle-city-curling-club",
+  "name": "Circle City Curling Club",
+  "city": "Anderson",
+  "province": "IN",
+  "country": "US",
+  "lat": 40.061369,
+  "lng": -85.70467,
+  "website": "https://circlecitycurling.com/",
+  "phone": "",
+  "email": "",
+  "club_types": []
+ },
+ {
+  "slug": "fort-wayne-curling-club",
+  "name": "Fort Wayne Curling Club",
+  "city": "Fort Wayne",
+  "province": "IN",
+  "country": "US",
+  "lat": 41.112266,
+  "lng": -85.149086,
+  "website": "http://fortwaynecurling.com/",
+  "phone": "+1 (260) 739-5182",
+  "email": "",
+  "club_types": []
+ }
+]

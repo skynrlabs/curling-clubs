@@ -1,0 +1,28 @@
+[
+ {
+  "slug": "curling-club-pwa-zoetermeer",
+  "name": "Curling Club PWA Zoetermeer",
+  "city": "Zoetermeer",
+  "province": "ZHO",
+  "country": "NL",
+  "lat": null,
+  "lng": null,
+  "website": "http://www.ccpwa.nl/",
+  "phone": "+31648492620",
+  "email": "curling@ccpwa.nl",
+  "club_types": []
+ },
+ {
+  "slug": "curlingbaan-zoetermeer",
+  "name": "Curlingbaan Zoetermeer",
+  "city": "Zoetermeer",
+  "province": "ZHO",
+  "country": "NL",
+  "lat": null,
+  "lng": null,
+  "website": "https://www.curlingbaan.nl/",
+  "phone": "+31793305065",
+  "email": "info@curlingbaan.nl",
+  "club_types": []
+ }
+]

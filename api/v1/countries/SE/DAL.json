@@ -1,0 +1,28 @@
+[
+ {
+  "slug": "borlange-curlinghall",
+  "name": "Borlänge Curlinghall",
+  "city": "Borlänge",
+  "province": "DAL",
+  "country": "SE",
+  "lat": 60.389614,
+  "lng": 15.410676,
+  "website": "",
+  "phone": "",
+  "email": "",
+  "club_types": []
+ },
+ {
+  "slug": "leksands-curlinghall",
+  "name": "Leksands Curlinghall",
+  "city": "Leksand",
+  "province": "DAL",
+  "country": "SE",
+  "lat": 60.73117,
+  "lng": 14.949632,
+  "website": "",
+  "phone": "",
+  "email": "",
+  "club_types": []
+ }
+]

@@ -1,0 +1,28 @@
+{
+ "slug": "brainerd-lakes-curling-club",
+ "name": "Brainerd Lakes Curling Club",
+ "city": "Brainerd",
+ "province": "MN",
+ "country": "US",
+ "location_name": "",
+ "address": "2000 Southeast 13th Street",
+ "address2": "",
+ "postal_code": "56401",
+ "lat": 46.332912,
+ "lng": -94.188281,
+ "website": "http://brainerdcurling.org/",
+ "website_platform": "other",
+ "email": "brainerdlakescurling@gmail.com",
+ "phone": "+1 (218) 831-1484",
+ "club_types": [],
+ "socials": {
+  "facebook": "https://www.facebook.com/brainerdcurling"
+ },
+ "description": "",
+ "ice_times": "",
+ "facilities": "",
+ "membership_info": "",
+ "history": "",
+ "updated": "2026-07-23",
+ "coords_source": "osm"
+}

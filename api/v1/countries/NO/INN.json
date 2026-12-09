@@ -1,0 +1,28 @@
+[
+ {
+  "slug": "hedmarken-curlingklubb",
+  "name": "Hedmarken Curlingklubb",
+  "city": "Stange",
+  "province": "INN",
+  "country": "NO",
+  "lat": null,
+  "lng": null,
+  "website": "http://www.hedmarkencurling.no/",
+  "phone": "+47 41 61 10 10",
+  "email": "post@hedmarkencurling.no",
+  "club_types": []
+ },
+ {
+  "slug": "lillehammer-curlingklubb",
+  "name": "Lillehammer Curlingklubb",
+  "city": "Lillehammer",
+  "province": "INN",
+  "country": "NO",
+  "lat": 61.123163,
+  "lng": 10.47135,
+  "website": "https://lillehammercurling.no/",
+  "phone": "+47 47 63 90 93",
+  "email": "post@lillehammercurling.com",
+  "club_types": []
+ }
+]

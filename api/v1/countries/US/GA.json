@@ -1,0 +1,36 @@
+[
+ {
+  "slug": "atlanta-curling-club",
+  "name": "Atlanta Curling Club",
+  "city": "Duluth",
+  "province": "GA",
+  "country": "US",
+  "lat": 33.979218,
+  "lng": -84.09062,
+  "website": "http://www.atlantacurlingclub.com/",
+  "phone": "+1 (678) 590-2875",
+  "email": "",
+  "club_types": []
+ },
+ {
+  "slug": "peachtree-curling-association",
+  "name": "Peachtree Curling Association",
+  "city": "Marietta",
+  "province": "GA",
+  "country": "US",
+  "lat": 33.966088,
+  "lng": -84.41078,
+  "website": "https://peachtreecurlingassociation.org/",
+  "phone": "+1 (470) 729-2875",
+  "email": "",
+  "club_types": [
+   "recreational",
+   "competitive",
+   "mixed",
+   "youth",
+   "seniors",
+   "wheelchair",
+   "learn-to-curl"
+  ]
+ }
+]

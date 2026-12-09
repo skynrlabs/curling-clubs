@@ -1,0 +1,54 @@
+[
+ {
+  "slug": "charlando-curling-club",
+  "name": "CharLando Curling Club",
+  "city": "Charlotte",
+  "province": "NC",
+  "country": "US",
+  "lat": 35.227209,
+  "lng": -80.843083,
+  "website": "https://x.com/teamcharlando",
+  "phone": "",
+  "email": "",
+  "club_types": []
+ },
+ {
+  "slug": "charlotte-curling-association",
+  "name": "Charlotte Curling Association",
+  "city": "Charlotte",
+  "province": "NC",
+  "country": "US",
+  "lat": 35.313159,
+  "lng": -80.837451,
+  "website": "http://www.charlottecurling.com/",
+  "phone": "",
+  "email": "",
+  "club_types": []
+ },
+ {
+  "slug": "coastal-carolina-curling-club",
+  "name": "Coastal Carolina Curling Club",
+  "city": "Wilmington",
+  "province": "NC",
+  "country": "US",
+  "lat": 34.235285,
+  "lng": -77.948728,
+  "website": "http://www.coastalcurling.com",
+  "phone": "",
+  "email": "",
+  "club_types": []
+ },
+ {
+  "slug": "triangle-curling-club",
+  "name": "Triangle Curling Club",
+  "city": "Durham",
+  "province": "NC",
+  "country": "US",
+  "lat": 35.942394,
+  "lng": -78.874044,
+  "website": "http://trianglecurling.com/",
+  "phone": "",
+  "email": "",
+  "club_types": []
+ }
+]

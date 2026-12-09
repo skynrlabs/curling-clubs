@@ -1,0 +1,31 @@
+{
+ "slug": "two-harbors-curling-club",
+ "name": "Two Harbors Curling Club",
+ "city": "Two Harbors",
+ "province": "MN",
+ "country": "US",
+ "location_name": "",
+ "address": "1349 Minnesota 61",
+ "address2": "",
+ "postal_code": "55616",
+ "lat": 47.019944,
+ "lng": -91.697713,
+ "website": "https://twoharborscurling.com/",
+ "website_platform": "other",
+ "email": "thcurlingclub@gmail.com",
+ "phone": "+1 (218) 834-2664",
+ "club_types": [
+  "recreational",
+  "competitive",
+  "mixed",
+  "youth"
+ ],
+ "socials": {},
+ "description": "",
+ "ice_times": "",
+ "facilities": "",
+ "membership_info": "",
+ "history": "",
+ "updated": "2026-07-23",
+ "coords_source": "osm"
+}

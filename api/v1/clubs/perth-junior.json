@@ -1,0 +1,30 @@
+{
+ "slug": "perth-junior",
+ "name": "Perth Junior Curling Club",
+ "city": "Perth",
+ "province": "SCT",
+ "country": "GB",
+ "location_name": "",
+ "address": "",
+ "address2": "",
+ "postal_code": "",
+ "lat": 56.395876,
+ "lng": -3.43031,
+ "website": "",
+ "website_platform": "unknown",
+ "email": "",
+ "phone": "",
+ "club_types": [
+  "youth",
+  "recreational",
+  "competitive"
+ ],
+ "socials": {},
+ "description": "",
+ "ice_times": "",
+ "facilities": "",
+ "membership_info": "",
+ "history": "",
+ "updated": "2026-07-08",
+ "coords_source": "osm"
+}

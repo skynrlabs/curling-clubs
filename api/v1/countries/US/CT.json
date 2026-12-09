@@ -1,0 +1,41 @@
+[
+ {
+  "slug": "hartford-curling-club",
+  "name": "Hartford Curling Club",
+  "city": "West Hartford",
+  "province": "CT",
+  "country": "US",
+  "lat": 41.762045,
+  "lng": -72.74204,
+  "website": "https://hartfordcurling.com/",
+  "phone": "",
+  "email": "",
+  "club_types": []
+ },
+ {
+  "slug": "norfolk-curling-club",
+  "name": "Norfolk Curling Club",
+  "city": "Norfolk",
+  "province": "CT",
+  "country": "US",
+  "lat": 41.981988,
+  "lng": -73.215669,
+  "website": "https://norfolkcurlingclub.org/",
+  "phone": "+1 (860) 542-1100",
+  "email": "",
+  "club_types": []
+ },
+ {
+  "slug": "nutmeg-curling-club",
+  "name": "Nutmeg Curling Club",
+  "city": "Bridgeport",
+  "province": "CT",
+  "country": "US",
+  "lat": 41.206017,
+  "lng": -73.18826,
+  "website": "https://nutmegcurling.com/",
+  "phone": "+1 (203) 615-0077",
+  "email": "info@nutmegcurling.com",
+  "club_types": []
+ }
+]

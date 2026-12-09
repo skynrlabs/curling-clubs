@@ -1,0 +1,28 @@
+[
+ {
+  "slug": "oklahoma-curling-club",
+  "name": "Oklahoma Curling Club",
+  "city": "Oklahoma City",
+  "province": "OK",
+  "country": "US",
+  "lat": 35.619038,
+  "lng": -97.497601,
+  "website": "http://www.okcurling.com/",
+  "phone": "",
+  "email": "",
+  "club_types": []
+ },
+ {
+  "slug": "tulsa-curling-club",
+  "name": "Tulsa Curling Club",
+  "city": "Tulsa",
+  "province": "OK",
+  "country": "US",
+  "lat": 35.953941,
+  "lng": -95.922319,
+  "website": "https://tulsacurlingclub.com/",
+  "phone": "",
+  "email": "",
+  "club_types": []
+ }
+]

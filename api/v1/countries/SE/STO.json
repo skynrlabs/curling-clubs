@@ -1,0 +1,28 @@
+[
+ {
+  "slug": "curlinghallen-sodertalje",
+  "name": "Curlinghallen Södertälje",
+  "city": "Södertälje",
+  "province": "STO",
+  "country": "SE",
+  "lat": null,
+  "lng": null,
+  "website": "https://www.sodertalje.se/kultur-och-fritid/boka-idrottsanlaggning/anlaggningsregister/curlinghallen/",
+  "phone": "",
+  "email": "",
+  "club_types": []
+ },
+ {
+  "slug": "sundbybergs-curlinghall",
+  "name": "Sundbybergs Curlinghall",
+  "city": "Sundbyberg",
+  "province": "STO",
+  "country": "SE",
+  "lat": null,
+  "lng": null,
+  "website": "https://www.curlinghallen.se/",
+  "phone": "",
+  "email": "",
+  "club_types": []
+ }
+]

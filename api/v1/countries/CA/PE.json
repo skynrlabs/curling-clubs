@@ -1,0 +1,54 @@
+[
+ {
+  "slug": "cornwall-curling-club-1777a2",
+  "name": "Cornwall Curling Club",
+  "city": "Cornwall",
+  "province": "PE",
+  "country": "CA",
+  "lat": 46.227543,
+  "lng": -63.218278,
+  "website": "",
+  "phone": "",
+  "email": "",
+  "club_types": []
+ },
+ {
+  "slug": "crapaud-community-curling-club",
+  "name": "Crapaud Community Curling Club",
+  "city": "Crapaud",
+  "province": "PE",
+  "country": "CA",
+  "lat": 46.239848,
+  "lng": -63.499696,
+  "website": "https://crapaudcurlingclub.ca/",
+  "phone": "+1 (902) 658-2789",
+  "email": "",
+  "club_types": []
+ },
+ {
+  "slug": "montague-curling-club",
+  "name": "Montague Curling Club",
+  "city": "Montague",
+  "province": "PE",
+  "country": "CA",
+  "lat": 46.167978,
+  "lng": -62.646757,
+  "website": "http://montaguecurling.ca/",
+  "phone": "+1 (902) 838-2513",
+  "email": "",
+  "club_types": []
+ },
+ {
+  "slug": "west-prince-curling-club",
+  "name": "West Prince Curling Club",
+  "city": "Bloomfield",
+  "province": "PE",
+  "country": "CA",
+  "lat": 46.774234,
+  "lng": -64.229314,
+  "website": "",
+  "phone": "",
+  "email": "",
+  "club_types": []
+ }
+]

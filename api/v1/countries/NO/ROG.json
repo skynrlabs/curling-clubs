@@ -1,0 +1,28 @@
+[
+ {
+  "slug": "haugesund-curlingklubb",
+  "name": "Haugesund Curlingklubb",
+  "city": "Haugesund",
+  "province": "ROG",
+  "country": "NO",
+  "lat": null,
+  "lng": null,
+  "website": "http://www.haugesundcurlingklubb.no/",
+  "phone": "+47 415 12 646",
+  "email": "post@haugesundcurlingklubb.no",
+  "club_types": []
+ },
+ {
+  "slug": "sormarka-curlingklubb-stavanger",
+  "name": "Sørmarka Curlingklubb",
+  "city": "Stavanger",
+  "province": "ROG",
+  "country": "NO",
+  "lat": null,
+  "lng": null,
+  "website": "",
+  "phone": "+47 970 93 559",
+  "email": "post@sormarka-curlingklubb.no",
+  "club_types": []
+ }
+]

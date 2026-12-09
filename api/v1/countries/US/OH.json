@@ -1,0 +1,80 @@
+[
+ {
+  "slug": "bowling-green-curling-club",
+  "name": "Bowling Green Curling Club",
+  "city": "Bowling Green",
+  "province": "OH",
+  "country": "US",
+  "lat": 41.374774,
+  "lng": -83.651323,
+  "website": "http://www.bgcurlingclub.com/",
+  "phone": "",
+  "email": "",
+  "club_types": [
+   "recreational",
+   "competitive",
+   "mixed",
+   "youth"
+  ]
+ },
+ {
+  "slug": "cincinnati-curling-club",
+  "name": "Cincinnati Curling Club",
+  "city": "Butler County",
+  "province": "OH",
+  "country": "US",
+  "lat": 39.308907,
+  "lng": -84.453072,
+  "website": "http://cincinnaticurlingclub.org/",
+  "phone": "+1 (513) 401-5355",
+  "email": "",
+  "club_types": []
+ },
+ {
+  "slug": "columbus-curling-club",
+  "name": "Columbus Curling Club",
+  "city": "Columbus",
+  "province": "OH",
+  "country": "US",
+  "lat": 40.02576,
+  "lng": -82.996096,
+  "website": "http://www.columbuscurling.com/",
+  "phone": "+1 (614) 265-2875",
+  "email": "",
+  "club_types": []
+ },
+ {
+  "slug": "curl-troy",
+  "name": "Curl Troy",
+  "city": "Troy",
+  "province": "OH",
+  "country": "US",
+  "lat": 40.039498,
+  "lng": -84.203277,
+  "website": "http://www.curltroy.org/",
+  "phone": "",
+  "email": "",
+  "club_types": []
+ },
+ {
+  "slug": "mayfield-curling-club",
+  "name": "Mayfield Curling Club",
+  "city": "Warrensville Heights",
+  "province": "OH",
+  "country": "US",
+  "lat": 41.425424,
+  "lng": -81.516063,
+  "website": "http://mayfieldcurling.com/",
+  "phone": "+1 (216) 510-6001",
+  "email": "",
+  "club_types": [
+   "recreational",
+   "competitive",
+   "mixed",
+   "youth",
+   "seniors",
+   "mens",
+   "womens"
+  ]
+ }
+]

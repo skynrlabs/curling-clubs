@@ -1,0 +1,28 @@
+[
+ {
+  "slug": "cc-limmattal-urdorf",
+  "name": "CC Limmattal",
+  "city": "Urdorf",
+  "province": "ZH",
+  "country": "CH",
+  "lat": 47.37767,
+  "lng": 8.429768,
+  "website": "https://www.cclimmattal.ch/",
+  "phone": "",
+  "email": "",
+  "club_types": []
+ },
+ {
+  "slug": "curling-center-wallisellen",
+  "name": "Curling Center Wallisellen",
+  "city": "Wallisellen",
+  "province": "ZH",
+  "country": "CH",
+  "lat": 47.415377,
+  "lng": 8.609837,
+  "website": "https://www.curling-wallisellen.ch/",
+  "phone": "",
+  "email": "",
+  "club_types": []
+ }
+]

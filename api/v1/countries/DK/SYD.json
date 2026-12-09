@@ -1,0 +1,41 @@
+[
+ {
+  "slug": "curling-club-odin-dk",
+  "name": "Curling Club Odin",
+  "city": "Vojens",
+  "province": "SYD",
+  "country": "DK",
+  "lat": null,
+  "lng": null,
+  "website": "https://curlingclubodin.dk/",
+  "phone": "",
+  "email": "",
+  "club_types": []
+ },
+ {
+  "slug": "esbjerg-curling-klub",
+  "name": "Esbjerg Curling Klub",
+  "city": "Esbjerg",
+  "province": "SYD",
+  "country": "DK",
+  "lat": 55.482936,
+  "lng": 8.485792,
+  "website": "https://esbjergcurling.dk/",
+  "phone": "",
+  "email": "",
+  "club_types": []
+ },
+ {
+  "slug": "odense-curling-club",
+  "name": "Odense Curling Club",
+  "city": "Odense",
+  "province": "SYD",
+  "country": "DK",
+  "lat": 55.418217,
+  "lng": 10.452345,
+  "website": "http://odensecurlingclub.dk/",
+  "phone": "",
+  "email": "",
+  "club_types": []
+ }
+]

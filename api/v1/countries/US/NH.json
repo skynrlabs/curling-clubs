@@ -1,0 +1,57 @@
+[
+ {
+  "slug": "granite-curling-club-nh",
+  "name": "Granite Curling Club (NH)",
+  "city": "Hollis",
+  "province": "NH",
+  "country": "US",
+  "lat": 42.743162,
+  "lng": -71.591333,
+  "website": "",
+  "phone": "",
+  "email": "",
+  "club_types": []
+ },
+ {
+  "slug": "mount-washington-valley-curling-club",
+  "name": "Mount Washington Valley Curling Club",
+  "city": "Conway",
+  "province": "NH",
+  "country": "US",
+  "lat": 43.976097,
+  "lng": -71.129035,
+  "website": "https://mwvcurlingclub.org/",
+  "phone": "",
+  "email": "curl@mwvcurlingclub.org",
+  "club_types": []
+ },
+ {
+  "slug": "nashua-country-club",
+  "name": "Nashua Country Club",
+  "city": "Nashua",
+  "province": "NH",
+  "country": "US",
+  "lat": 42.7389,
+  "lng": -71.448541,
+  "website": "http://www.nashuacountryclub.com/",
+  "phone": "+1 (603) 888-0121",
+  "email": "",
+  "club_types": []
+ },
+ {
+  "slug": "plymouth-rocks-curling-club",
+  "name": "Plymouth Rocks Curling Club",
+  "city": "Plymouth",
+  "province": "NH",
+  "country": "US",
+  "lat": 43.744065,
+  "lng": -71.723839,
+  "website": "https://plymouthrocksccorg.wordpress.com/",
+  "phone": "",
+  "email": "",
+  "club_types": [
+   "recreational",
+   "competitive"
+  ]
+ }
+]

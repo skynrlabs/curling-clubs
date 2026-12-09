@@ -1,0 +1,28 @@
+[
+ {
+  "slug": "curlvegas",
+  "name": "CurlVegas",
+  "city": "Las Vegas",
+  "province": "NV",
+  "country": "US",
+  "lat": 36.07531,
+  "lng": -115.107445,
+  "website": "https://www.curlvegas.com/?utm_source=GMB&utm_medium=organic&utm_content=listing&utm_campaign=CurlVegas1",
+  "phone": "+1 (702) 614-9392",
+  "email": "",
+  "club_types": []
+ },
+ {
+  "slug": "lake-tahoe-epic-curling",
+  "name": "Lake Tahoe Epic Curling",
+  "city": "Stateline",
+  "province": "NV",
+  "country": "US",
+  "lat": 38.966369,
+  "lng": -119.931045,
+  "website": "http://tahoecurling.com/",
+  "phone": "+1 (775) 600-1972",
+  "email": "curltahoe@gmail.com",
+  "club_types": []
+ }
+]

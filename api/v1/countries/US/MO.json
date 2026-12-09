@@ -1,0 +1,41 @@
+[
+ {
+  "slug": "kansas-city-curling-club",
+  "name": "Kansas City Curling Club",
+  "city": "Blue Springs",
+  "province": "MO",
+  "country": "US",
+  "lat": 39.030556,
+  "lng": -94.278868,
+  "website": "https://www.kccurling.com/",
+  "phone": "+1 (816) 678-7634",
+  "email": "",
+  "club_types": []
+ },
+ {
+  "slug": "st-joseph-curling-club",
+  "name": "St. Joseph Curling Club",
+  "city": "St. Joseph",
+  "province": "MO",
+  "country": "US",
+  "lat": 39.768605,
+  "lng": -94.846632,
+  "website": "",
+  "phone": "",
+  "email": "",
+  "club_types": []
+ },
+ {
+  "slug": "st-louis-curling-club",
+  "name": "St. Louis Curling Club",
+  "city": "Creve Coeur",
+  "province": "MO",
+  "country": "US",
+  "lat": 38.6657,
+  "lng": -90.435582,
+  "website": "http://stlouiscurlingclub.org/",
+  "phone": "",
+  "email": "",
+  "club_types": []
+ }
+]

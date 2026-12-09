@@ -1,0 +1,28 @@
+[
+ {
+  "slug": "belfast-curling-club",
+  "name": "Belfast Curling Club",
+  "city": "Belfast",
+  "province": "ME",
+  "country": "US",
+  "lat": 44.4141,
+  "lng": -69.059249,
+  "website": "https://belfastcurlingclub.org/",
+  "phone": "+1 (207) 338-9851",
+  "email": "",
+  "club_types": []
+ },
+ {
+  "slug": "pine-tree-curling-club",
+  "name": "Pine Tree Curling Club",
+  "city": "Portland",
+  "province": "ME",
+  "country": "US",
+  "lat": 43.656497,
+  "lng": -70.27626,
+  "website": "http://www.pinetreecurlingclub.com/",
+  "phone": "",
+  "email": "",
+  "club_types": []
+ }
+]

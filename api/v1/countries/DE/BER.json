@@ -1,0 +1,28 @@
+[
+ {
+  "slug": "berliner-schlittschuhclub-curling",
+  "name": "Berliner Schlittschuhclub - Curling",
+  "city": "Berlin",
+  "province": "BER",
+  "country": "DE",
+  "lat": 52.467505,
+  "lng": 13.439166,
+  "website": "https://bsc-curling.de/",
+  "phone": "",
+  "email": "",
+  "club_types": []
+ },
+ {
+  "slug": "curling-in-berlin",
+  "name": "Curling-in-Berlin",
+  "city": "Berlin",
+  "province": "BER",
+  "country": "DE",
+  "lat": 52.467505,
+  "lng": 13.439166,
+  "website": "https://curling-in-berlin.de/",
+  "phone": "",
+  "email": "",
+  "club_types": []
+ }
+]

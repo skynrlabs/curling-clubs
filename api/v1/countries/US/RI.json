@@ -1,0 +1,28 @@
+[
+ {
+  "slug": "ocean-state-curling-club",
+  "name": "Ocean State Curling Club",
+  "city": "Smithfield",
+  "province": "RI",
+  "country": "US",
+  "lat": 41.881607,
+  "lng": -71.540376,
+  "website": "https://oceanstatecurling.org/",
+  "phone": "+1 (401) 903-2875",
+  "email": "",
+  "club_types": []
+ },
+ {
+  "slug": "pawcatuck-river-curling-club",
+  "name": "Pawcatuck River Curling Club",
+  "city": "Westerly",
+  "province": "RI",
+  "country": "US",
+  "lat": 41.3776,
+  "lng": -71.827291,
+  "website": "",
+  "phone": "",
+  "email": "",
+  "club_types": []
+ }
+]

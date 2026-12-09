@@ -1,0 +1,28 @@
+[
+ {
+  "slug": "chesapeake-curling-club",
+  "name": "Chesapeake Curling Club",
+  "city": "Easton",
+  "province": "MD",
+  "country": "US",
+  "lat": 38.826023,
+  "lng": -76.062226,
+  "website": "http://chesapeakecurling.org/",
+  "phone": "",
+  "email": "chesapeakecurlingclub@gmail.com",
+  "club_types": []
+ },
+ {
+  "slug": "potomac-curling-club",
+  "name": "Potomac Curling Club",
+  "city": "Laurel",
+  "province": "MD",
+  "country": "US",
+  "lat": 39.078512,
+  "lng": -76.921533,
+  "website": "https://curldc.org/",
+  "phone": "+1 (301) 362-1116",
+  "email": "",
+  "club_types": []
+ }
+]

@@ -1,0 +1,28 @@
+[
+ {
+  "slug": "loimaa-cc",
+  "name": "Loimaa CC",
+  "city": "Loimaa",
+  "province": "VARF",
+  "country": "FI",
+  "lat": null,
+  "lng": null,
+  "website": "https://loimaacc.fi/",
+  "phone": "",
+  "email": "",
+  "club_types": []
+ },
+ {
+  "slug": "turun-curling",
+  "name": "Turun Curling",
+  "city": "Turku",
+  "province": "VARF",
+  "country": "FI",
+  "lat": null,
+  "lng": null,
+  "website": "https://turuncurling.fi/",
+  "phone": "",
+  "email": "",
+  "club_types": []
+ }
+]

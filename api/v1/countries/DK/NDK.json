@@ -1,0 +1,28 @@
+[
+ {
+  "slug": "aalborg-curling-klub",
+  "name": "Aalborg Curling Klub",
+  "city": "Aalborg",
+  "province": "NDK",
+  "country": "DK",
+  "lat": null,
+  "lng": null,
+  "website": "https://aalborg-curling.dk/",
+  "phone": "",
+  "email": "",
+  "club_types": []
+ },
+ {
+  "slug": "frederikshavn-curling-club",
+  "name": "Frederikshavn Curling Club",
+  "city": "Frederikshavn",
+  "province": "NDK",
+  "country": "DK",
+  "lat": null,
+  "lng": null,
+  "website": "http://frederikshavncurling.dk/",
+  "phone": "",
+  "email": "",
+  "club_types": []
+ }
+]

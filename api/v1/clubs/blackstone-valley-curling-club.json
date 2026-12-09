@@ -1,0 +1,29 @@
+{
+ "slug": "blackstone-valley-curling-club",
+ "name": "Blackstone Valley Curling Club",
+ "city": "Hopedale",
+ "province": "MA",
+ "country": "US",
+ "location_name": "",
+ "address": "121 Plain Street",
+ "address2": "",
+ "postal_code": "01747",
+ "lat": 42.102908,
+ "lng": -71.514787,
+ "website": "http://www.bvcurlingclub.com/",
+ "website_platform": "other",
+ "email": "contactus@bvcurlingclub.com",
+ "phone": "+1 (508) 422-7004",
+ "club_types": [
+  "recreational",
+  "competitive"
+ ],
+ "socials": {},
+ "description": "",
+ "ice_times": "",
+ "facilities": "",
+ "membership_info": "",
+ "history": "",
+ "updated": "2026-07-20",
+ "coords_source": "osm"
+}

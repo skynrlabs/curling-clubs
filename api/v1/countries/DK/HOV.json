@@ -1,0 +1,41 @@
+[
+ {
+  "slug": "gentofte-curling-club",
+  "name": "Gentofte Curling Club",
+  "city": "Gentofte",
+  "province": "HOV",
+  "country": "DK",
+  "lat": null,
+  "lng": null,
+  "website": "https://gentoftecurling.dk/",
+  "phone": "",
+  "email": "",
+  "club_types": []
+ },
+ {
+  "slug": "hvidovre-curling-club",
+  "name": "Hvidovre Curling Club",
+  "city": "Hvidovre",
+  "province": "HOV",
+  "country": "DK",
+  "lat": null,
+  "lng": null,
+  "website": "https://hcc.dk/",
+  "phone": "+4591475938",
+  "email": "",
+  "club_types": []
+ },
+ {
+  "slug": "taarnby-curling-club",
+  "name": "Taarnby Curling Club",
+  "city": "Kastrup",
+  "province": "HOV",
+  "country": "DK",
+  "lat": null,
+  "lng": null,
+  "website": "https://taarnbycurlingclub.dk/",
+  "phone": "",
+  "email": "",
+  "club_types": []
+ }
+]

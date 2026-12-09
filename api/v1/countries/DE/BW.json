@@ -1,0 +1,54 @@
+[
+ {
+  "slug": "bad-hills-curling",
+  "name": "Curling-Club Baden Hills",
+  "city": "Baden-Baden",
+  "province": "BW",
+  "country": "DE",
+  "lat": 48.757452,
+  "lng": 8.243738,
+  "website": "https://curlingclub-badenhills.de/",
+  "phone": "",
+  "email": "",
+  "club_types": []
+ },
+ {
+  "slug": "curling-club-schwenningen",
+  "name": "Curling-Club Schwenningen",
+  "city": "Villingen-Schwenningen",
+  "province": "BW",
+  "country": "DE",
+  "lat": 48.063152,
+  "lng": 8.492962,
+  "website": "https://curling-schwenningen.de/",
+  "phone": "",
+  "email": "",
+  "club_types": []
+ },
+ {
+  "slug": "curlingsport-konstanz",
+  "name": "Curlingsport Konstanz",
+  "city": "Konstanz",
+  "province": "BW",
+  "country": "DE",
+  "lat": 47.659216,
+  "lng": 9.175072,
+  "website": "https://curlingsport-konstanz.de/",
+  "phone": "",
+  "email": "",
+  "club_types": []
+ },
+ {
+  "slug": "mannheimer-curling-club",
+  "name": "Mannheimer Curling Club",
+  "city": "Mannheim",
+  "province": "BW",
+  "country": "DE",
+  "lat": 49.489291,
+  "lng": 8.46731,
+  "website": "http://mannheimer-curlingclub.de/",
+  "phone": "",
+  "email": "",
+  "club_types": []
+ }
+]

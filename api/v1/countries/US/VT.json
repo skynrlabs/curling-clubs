@@ -1,0 +1,41 @@
+[
+ {
+  "slug": "green-mountain-curling-club",
+  "name": "Green Mountain Curling Club",
+  "city": "Burlington",
+  "province": "VT",
+  "country": "US",
+  "lat": 44.47616,
+  "lng": -73.212906,
+  "website": "http://www.greenmountaincurlingclub.org/",
+  "phone": "",
+  "email": "",
+  "club_types": []
+ },
+ {
+  "slug": "rutland-rocks-curling-club",
+  "name": "Rutland Rocks Curling Club",
+  "city": "Rutland",
+  "province": "VT",
+  "country": "US",
+  "lat": 43.608479,
+  "lng": -72.972477,
+  "website": "http://www.rutlandrocks.com",
+  "phone": "",
+  "email": "",
+  "club_types": []
+ },
+ {
+  "slug": "upper-valley-curling-club",
+  "name": "Upper Valley Curling Club",
+  "city": "Windsor",
+  "province": "VT",
+  "country": "US",
+  "lat": 43.525011,
+  "lng": -72.498487,
+  "website": "http://www.uppervalleycurling.org/?page_id=17",
+  "phone": "+1 (802) 281-2894",
+  "email": "",
+  "club_types": []
+ }
+]

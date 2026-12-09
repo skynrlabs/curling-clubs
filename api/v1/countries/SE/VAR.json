@@ -1,0 +1,28 @@
+[
+ {
+  "slug": "karlstads-curling-arena",
+  "name": "Karlstads Curling Arena",
+  "city": "Karlstad",
+  "province": "VAR",
+  "country": "SE",
+  "lat": 59.400258,
+  "lng": 13.564054,
+  "website": "https://kck.se",
+  "phone": "",
+  "email": "",
+  "club_types": []
+ },
+ {
+  "slug": "kristinehamns-curlinghall",
+  "name": "Kristinehamns Curlinghall",
+  "city": "Kristinehamn",
+  "province": "VAR",
+  "country": "SE",
+  "lat": null,
+  "lng": null,
+  "website": "",
+  "phone": "",
+  "email": "",
+  "club_types": []
+ }
+]

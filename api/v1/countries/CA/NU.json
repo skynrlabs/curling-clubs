@@ -1,0 +1,28 @@
+[
+ {
+  "slug": "iqaluit-curling-club-dc2475",
+  "name": "Iqaluit Curling Club",
+  "city": "Iqaluit",
+  "province": "NU",
+  "country": "CA",
+  "lat": 63.729624,
+  "lng": -68.445532,
+  "website": "",
+  "phone": "+1 (867) 979-5622",
+  "email": "",
+  "club_types": []
+ },
+ {
+  "slug": "qavik-curling-club-1cdc12",
+  "name": "Qavik Curling Club",
+  "city": "Rankin Inlet",
+  "province": "NU",
+  "country": "CA",
+  "lat": 62.803027,
+  "lng": -92.086801,
+  "website": "",
+  "phone": "",
+  "email": "",
+  "club_types": []
+ }
+]

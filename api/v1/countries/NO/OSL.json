@@ -1,0 +1,28 @@
+[
+ {
+  "slug": "bygdoy-curling-club",
+  "name": "Bygdøy Curling Club",
+  "city": "Oslo",
+  "province": "OSL",
+  "country": "NO",
+  "lat": 59.883201,
+  "lng": 10.833163,
+  "website": "https://www.oslocurling.no/",
+  "phone": "+47 936 52 463",
+  "email": "bygdoy.curling.club@gmail.com",
+  "club_types": []
+ },
+ {
+  "slug": "oslo-curlingklubb",
+  "name": "Oslo Curlingklubb",
+  "city": "Fornebu",
+  "province": "OSL",
+  "country": "NO",
+  "lat": null,
+  "lng": null,
+  "website": "",
+  "phone": "+47 932 11 223",
+  "email": "ada.ingvaldsen@altiboxmail.no",
+  "club_types": []
+ }
+]

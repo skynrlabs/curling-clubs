@@ -1,0 +1,67 @@
+[
+ {
+  "slug": "brookings-curling-club",
+  "name": "Brookings Curling Club",
+  "city": "Brookings",
+  "province": "SD",
+  "country": "US",
+  "lat": 44.213963,
+  "lng": -96.832421,
+  "website": "https://www.brookingscc.com/",
+  "phone": "+1 (605) 693-4315",
+  "email": "",
+  "club_types": []
+ },
+ {
+  "slug": "rushmore-curling-club",
+  "name": "Rushmore Curling Club",
+  "city": "Rapid City",
+  "province": "SD",
+  "country": "US",
+  "lat": 44.080604,
+  "lng": -103.228023,
+  "website": "http://www.rushmorecurling.com/",
+  "phone": "",
+  "email": "",
+  "club_types": []
+ },
+ {
+  "slug": "sioux-falls-curling",
+  "name": "Sioux Falls Curling",
+  "city": "Sioux Falls",
+  "province": "SD",
+  "country": "US",
+  "lat": 43.594057,
+  "lng": -96.753886,
+  "website": "https://www.sfcurling.com/",
+  "phone": "",
+  "email": "",
+  "club_types": []
+ },
+ {
+  "slug": "watertown-curling-club",
+  "name": "Watertown Curling Club",
+  "city": "Watertown",
+  "province": "SD",
+  "country": "US",
+  "lat": 44.899211,
+  "lng": -97.115289,
+  "website": "https://www.sfcurling.com/",
+  "phone": "",
+  "email": "",
+  "club_types": []
+ },
+ {
+  "slug": "yankton-curling-club",
+  "name": "Yankton Curling Club",
+  "city": "Yankton",
+  "province": "SD",
+  "country": "US",
+  "lat": 42.877724,
+  "lng": -97.380797,
+  "website": "https://www.yanktonice.org/curling",
+  "phone": "",
+  "email": "contact@yanktoncurlingclub.org",
+  "club_types": []
+ }
+]

@@ -1,0 +1,29 @@
+{
+ "slug": "road-runner-curling-club",
+ "name": "Road Runner Curling Club",
+ "city": "Albuquerque",
+ "province": "NM",
+ "country": "US",
+ "location_name": "",
+ "address": "9530 Tramway Blvd NE",
+ "address2": "",
+ "postal_code": "87122",
+ "lat": 35.188677,
+ "lng": -106.494654,
+ "website": "https://roadrunnercurling.org/",
+ "website_platform": "ccm",
+ "email": "",
+ "phone": "",
+ "club_types": [
+  "recreational",
+  "competitive"
+ ],
+ "socials": {},
+ "description": "",
+ "ice_times": "",
+ "facilities": "",
+ "membership_info": "",
+ "history": "",
+ "updated": "2026-07-20",
+ "coords_source": "osm"
+}

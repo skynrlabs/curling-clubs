@@ -1,0 +1,54 @@
+[
+ {
+  "slug": "anchorage-curling-club",
+  "name": "Anchorage Curling Club",
+  "city": "Anchorage",
+  "province": "AK",
+  "country": "US",
+  "lat": 61.228951,
+  "lng": -149.875758,
+  "website": "https://anchoragecurling.com/",
+  "phone": "+1 (907) 227-3178",
+  "email": "curlanchorage@gmail.com",
+  "club_types": []
+ },
+ {
+  "slug": "fairbanks-curling-club",
+  "name": "Fairbanks Curling Club",
+  "city": "Fairbanks",
+  "province": "AK",
+  "country": "US",
+  "lat": 64.842287,
+  "lng": -147.759308,
+  "website": "https://curlfairbanks.org/",
+  "phone": "+1 (907) 452-2875",
+  "email": "",
+  "club_types": []
+ },
+ {
+  "slug": "palmer-curling-club",
+  "name": "Palmer Curling Club",
+  "city": "Palmer",
+  "province": "AK",
+  "country": "US",
+  "lat": 61.59957,
+  "lng": -149.11109,
+  "website": "https://palmercurling.com/",
+  "phone": "",
+  "email": "",
+  "club_types": []
+ },
+ {
+  "slug": "talkeetna-curling-club",
+  "name": "Talkeetna Curling Club",
+  "city": "Talkeetna",
+  "province": "AK",
+  "country": "US",
+  "lat": 62.267644,
+  "lng": -150.029529,
+  "website": "https://sites.google.com/talkeetnacurling.org/tyha/curling",
+  "phone": "",
+  "email": "",
+  "club_types": []
+ }
+]

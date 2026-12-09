@@ -1,0 +1,67 @@
+[
+ {
+  "slug": "jacksonville-granite-curling-club",
+  "name": "Jacksonville Granite Curling Club",
+  "city": "Jacksonville",
+  "province": "FL",
+  "country": "US",
+  "lat": 30.289511,
+  "lng": -81.634896,
+  "website": "https://www.jaxcurling.org/",
+  "phone": "+1 (904) 813-9835",
+  "email": "",
+  "club_types": []
+ },
+ {
+  "slug": "loggerhead-curling-club",
+  "name": "Loggerhead Curling Club",
+  "city": "Wellington",
+  "province": "FL",
+  "country": "US",
+  "lat": 26.619872,
+  "lng": -80.175347,
+  "website": "http://www.loggerheadcurling.com/",
+  "phone": "",
+  "email": "",
+  "club_types": []
+ },
+ {
+  "slug": "orlando-curling-club",
+  "name": "Orlando Curling Club",
+  "city": "Kissimmee",
+  "province": "FL",
+  "country": "US",
+  "lat": 28.279787,
+  "lng": -81.353849,
+  "website": "http://www.curlingorlando.com/",
+  "phone": "+1 (407) 536-6377",
+  "email": "",
+  "club_types": []
+ },
+ {
+  "slug": "tampa-bay-curling-club",
+  "name": "Tampa Bay Curling Club",
+  "city": "Wesley Chapel",
+  "province": "FL",
+  "country": "US",
+  "lat": 28.196252,
+  "lng": -82.380931,
+  "website": "https://www.tampabaycurling.com/",
+  "phone": "+1 (813) 758-2279",
+  "email": "",
+  "club_types": []
+ },
+ {
+  "slug": "ybor-city-curling-club",
+  "name": "Ybor City Curling Club",
+  "city": "Tampa",
+  "province": "FL",
+  "country": "US",
+  "lat": 27.944985,
+  "lng": -82.458311,
+  "website": "https://yborcitycurling.com/",
+  "phone": "",
+  "email": "",
+  "club_types": []
+ }
+]

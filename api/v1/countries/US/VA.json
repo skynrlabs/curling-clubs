@@ -1,0 +1,41 @@
+[
+ {
+  "slug": "blue-ridge-curling-club",
+  "name": "Blue Ridge Curling Club",
+  "city": "Charlottesville",
+  "province": "VA",
+  "country": "US",
+  "lat": 38.029306,
+  "lng": -78.476678,
+  "website": "http://www.blueridgeswimclub.com/",
+  "phone": "+1 (434) 242-6894",
+  "email": "",
+  "club_types": []
+ },
+ {
+  "slug": "curling-club-of-virginia",
+  "name": "Curling Club of Virginia",
+  "city": "Richmond",
+  "province": "VA",
+  "country": "US",
+  "lat": 37.538509,
+  "lng": -77.43428,
+  "website": "http://www.curlingva.com/",
+  "phone": "",
+  "email": "",
+  "club_types": []
+ },
+ {
+  "slug": "loudoun-curling-club",
+  "name": "Loudoun Curling Club",
+  "city": "Leesburg",
+  "province": "VA",
+  "country": "US",
+  "lat": 39.115451,
+  "lng": -77.564561,
+  "website": "",
+  "phone": "",
+  "email": "",
+  "club_types": []
+ }
+]

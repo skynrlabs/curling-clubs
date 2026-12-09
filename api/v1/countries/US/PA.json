@@ -1,0 +1,80 @@
+[
+ {
+  "slug": "anthracite-curling-club",
+  "name": "Anthracite Curling Club",
+  "city": "Wilkes-Barre",
+  "province": "PA",
+  "country": "US",
+  "lat": 41.241748,
+  "lng": -75.86914,
+  "website": "https://anthracitecurling.com/",
+  "phone": "",
+  "email": "",
+  "club_types": []
+ },
+ {
+  "slug": "bucks-county-curling-club",
+  "name": "Bucks County Curling Club",
+  "city": "Warminster",
+  "province": "PA",
+  "country": "US",
+  "lat": 40.224393,
+  "lng": -75.095409,
+  "website": "http://www.buckscountycurlingclub.org/",
+  "phone": "",
+  "email": "",
+  "club_types": []
+ },
+ {
+  "slug": "french-creek-curling-club-19a6e3",
+  "name": "French Creek Curling Club",
+  "city": "Erie",
+  "province": "PA",
+  "country": "US",
+  "lat": 42.129471,
+  "lng": -80.085269,
+  "website": "",
+  "phone": "",
+  "email": "",
+  "club_types": []
+ },
+ {
+  "slug": "philadelphia-curling-club",
+  "name": "Philadelphia Curling Club",
+  "city": "Paoli",
+  "province": "PA",
+  "country": "US",
+  "lat": 40.042494,
+  "lng": -75.491158,
+  "website": "http://www.philadelphiacurlingclub.org/",
+  "phone": "+1 (610) 285-8448",
+  "email": "info@philadelphiacurlingclub.org",
+  "club_types": []
+ },
+ {
+  "slug": "pittsburgh-curling-club",
+  "name": "Pittsburgh Curling Club",
+  "city": "McKees Rocks",
+  "province": "PA",
+  "country": "US",
+  "lat": 40.477545,
+  "lng": -80.077535,
+  "website": "https://www.pittsburghcurlingclub.com/",
+  "phone": "",
+  "email": "",
+  "club_types": []
+ },
+ {
+  "slug": "rail-city-curling-club",
+  "name": "Rail City Curling Club",
+  "city": "Ebensburg",
+  "province": "PA",
+  "country": "US",
+  "lat": 40.489901,
+  "lng": -78.744247,
+  "website": "http://railcitycurling.com/",
+  "phone": "+1 (814) 201-1887",
+  "email": "",
+  "club_types": []
+ }
+]

@@ -1,0 +1,31 @@
+{
+ "slug": "schenectady-curling-club",
+ "name": "Schenectady Curling Club",
+ "city": "Schenectady",
+ "province": "NY",
+ "country": "US",
+ "location_name": "",
+ "address": "1084 Balltown Road",
+ "address2": "",
+ "postal_code": "12309",
+ "lat": 42.805308,
+ "lng": -73.892304,
+ "website": "https://schenectadycurlingclub.us/",
+ "website_platform": "ccm",
+ "email": "",
+ "phone": "+1 (518) 372-4063",
+ "club_types": [
+  "recreational",
+  "competitive",
+  "mixed",
+  "youth"
+ ],
+ "socials": {},
+ "description": "",
+ "ice_times": "",
+ "facilities": "",
+ "membership_info": "",
+ "history": "",
+ "updated": "2026-07-20",
+ "coords_source": "osm"
+}

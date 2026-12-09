@@ -1,0 +1,54 @@
+[
+ {
+  "slug": "fort-smith-curling-and-winter-sports-centre-69dc06",
+  "name": "Fort Smith Curling and Winter Sports Centre",
+  "city": "Fort Smith",
+  "province": "NT",
+  "country": "CA",
+  "lat": 60.002574,
+  "lng": -111.893141,
+  "website": "",
+  "phone": "+1 (867) 872-2066",
+  "email": "",
+  "club_types": []
+ },
+ {
+  "slug": "hay-river-curling-club-f293ef",
+  "name": "Hay River Curling Club",
+  "city": "Hay River",
+  "province": "NT",
+  "country": "CA",
+  "lat": 60.815587,
+  "lng": -115.78661,
+  "website": "",
+  "phone": "",
+  "email": "",
+  "club_types": []
+ },
+ {
+  "slug": "inuvik-curling-club-23fba9",
+  "name": "Inuvik Curling Club",
+  "city": "Inuvik",
+  "province": "NT",
+  "country": "CA",
+  "lat": 68.358166,
+  "lng": -133.715199,
+  "website": "https://www.inuvikcurling.com/",
+  "phone": "",
+  "email": "",
+  "club_types": []
+ },
+ {
+  "slug": "yellowknife-curling-club",
+  "name": "Yellowknife Curling Club",
+  "city": "Yellowknife",
+  "province": "NT",
+  "country": "CA",
+  "lat": 62.461834,
+  "lng": -114.353872,
+  "website": "https://yellowknifecurling.com/",
+  "phone": "+1 (867) 873-4805",
+  "email": "manager@yellowknifecurling.com",
+  "club_types": []
+ }
+]

@@ -1,0 +1,28 @@
+[
+ {
+  "slug": "eissportclub-ilmenau-curling",
+  "name": "Eissportclub Ilmenau - Curling",
+  "city": "Ilmenau",
+  "province": "TH",
+  "country": "DE",
+  "lat": 50.686769,
+  "lng": 10.914238,
+  "website": "https://esc-ilmenau.de/",
+  "phone": "",
+  "email": "",
+  "club_types": []
+ },
+ {
+  "slug": "gsc-erfordia-erfurt-curling",
+  "name": "GSC Erfordia 1916 Erfurt - Curling",
+  "city": "Erfurt",
+  "province": "TH",
+  "country": "DE",
+  "lat": 50.977797,
+  "lng": 11.028736,
+  "website": "https://gsc-erfordia.de/",
+  "phone": "",
+  "email": "",
+  "club_types": []
+ }
+]

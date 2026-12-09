@@ -1,0 +1,28 @@
+[
+ {
+  "slug": "cedar-rapids-curling",
+  "name": "Cedar Rapids Curling",
+  "city": "Cedar Rapids",
+  "province": "IA",
+  "country": "US",
+  "lat": 41.965905,
+  "lng": -91.688612,
+  "website": "https://cedarrapidscurling.com/",
+  "phone": "+1 (319) 438-2875",
+  "email": "",
+  "club_types": []
+ },
+ {
+  "slug": "des-moines-curling-club",
+  "name": "Des Moines Curling Club",
+  "city": "West Des Moines",
+  "province": "IA",
+  "country": "US",
+  "lat": 41.5396,
+  "lng": -93.7983,
+  "website": "https://www.dmcurling.com/",
+  "phone": "",
+  "email": "",
+  "club_types": []
+ }
+]

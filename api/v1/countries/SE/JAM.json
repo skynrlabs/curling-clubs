@@ -1,0 +1,28 @@
+[
+ {
+  "slug": "svegs-curlinghall",
+  "name": "Svegs Curlinghall",
+  "city": "Sveg",
+  "province": "JAM",
+  "country": "SE",
+  "lat": null,
+  "lng": null,
+  "website": "",
+  "phone": "",
+  "email": "",
+  "club_types": []
+ },
+ {
+  "slug": "ostersunds-curlinghall",
+  "name": "Östersunds Curlinghall",
+  "city": "Östersund",
+  "province": "JAM",
+  "country": "SE",
+  "lat": null,
+  "lng": null,
+  "website": "",
+  "phone": "",
+  "email": "",
+  "club_types": []
+ }
+]

@@ -1,0 +1,18 @@
+[
+ {
+  "slug": "road-runner-curling-club",
+  "name": "Road Runner Curling Club",
+  "city": "Albuquerque",
+  "province": "NM",
+  "country": "US",
+  "lat": 35.188677,
+  "lng": -106.494654,
+  "website": "https://roadrunnercurling.org/",
+  "phone": "",
+  "email": "",
+  "club_types": [
+   "recreational",
+   "competitive"
+  ]
+ }
+]
